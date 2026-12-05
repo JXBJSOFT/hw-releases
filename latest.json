@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "tag": "bundle-2026.11.21.4",
+  "tag": "bundle-2026.12.05",
   "release_id": null,
   "repository": "JXBJSOFT/hw-releases",
-  "published_at": "2026-11-21T07:29:18Z",
+  "published_at": "2026-12-05T04:02:59Z",
   "assets": [
     {
       "platform": "android",
       "architecture": "universal",
       "format": "apk",
-      "version": "4.2.8",
-      "filename": "homework-android-v4.2.8.apk",
-      "size": 2217812,
-      "sha256": "aae4df8f58c71882ca86b7e749dad662457e597d22bc7a9a400a1d6fe50f9168",
-      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.11.21.4/homework-android-v4.2.8.apk",
-      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.11.21.4/homework-android-v4.2.8.apk",
-      "mirror_url": "/downloads/releases/bundle-2026.11.21.4/homework-android-v4.2.8.apk"
+      "version": "4.2.9",
+      "filename": "homework-android-v4.2.9.apk",
+      "size": 2218516,
+      "sha256": "2873f1f151a351a7660790391c819ce3e251e6d61553a2659d7fb46090053c0d",
+      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.05/homework-android-v4.2.9.apk",
+      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.05/homework-android-v4.2.9.apk",
+      "mirror_url": "/downloads/releases/bundle-2026.12.05/homework-android-v4.2.9.apk"
     },
     {
       "platform": "vela",
