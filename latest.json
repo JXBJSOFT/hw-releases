@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "tag": "bundle-2026.12.05",
+  "tag": "bundle-2026.12.20",
   "release_id": null,
   "repository": "JXBJSOFT/hw-releases",
-  "published_at": "2026-12-05T04:02:59Z",
+  "published_at": "2026-12-20T04:57:29.958Z",
   "assets": [
     {
       "platform": "android",
@@ -13,21 +13,21 @@
       "filename": "homework-android-v4.2.9.apk",
       "size": 2218516,
       "sha256": "2873f1f151a351a7660790391c819ce3e251e6d61553a2659d7fb46090053c0d",
-      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.05/homework-android-v4.2.9.apk",
-      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.05/homework-android-v4.2.9.apk",
-      "mirror_url": "/downloads/releases/bundle-2026.12.05/homework-android-v4.2.9.apk"
+      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-android-v4.2.9.apk",
+      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-android-v4.2.9.apk",
+      "mirror_url": "/downloads/releases/bundle-2026.12.20/homework-android-v4.2.9.apk"
     },
     {
       "platform": "vela",
       "architecture": "watch",
       "format": "rpk",
-      "version": "1.3.0",
-      "filename": "homework-vela-v1.3.0.rpk",
-      "size": 26527,
-      "sha256": "7a82ccab8ebc9f84a275dec8fff1dd70b31e02bcd6de3f2e7b4011a950cabdf5",
-      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.08.29/homework-vela-v1.3.0.rpk",
-      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.08.29/homework-vela-v1.3.0.rpk",
-      "mirror_url": "/downloads/releases/bundle-2026.08.29/homework-vela-v1.3.0.rpk"
+      "version": "1.4.0",
+      "filename": "homework-vela-v1.4.0.rpk",
+      "size": 28033,
+      "sha256": "899b700b3ac158ef89505c2eaa5d793bca825e25bcf414fa0498fafd5600dcf5",
+      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-vela-v1.4.0.rpk",
+      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-vela-v1.4.0.rpk",
+      "mirror_url": "/downloads/releases/bundle-2026.12.20/homework-vela-v1.4.0.rpk"
     },
     {
       "platform": "windows",
@@ -37,9 +37,9 @@
       "filename": "homework-windows-v1.0.0-x64.exe",
       "size": 118044176,
       "sha256": "73d306f44572a0886eaa81e000e4203a5dc9d35f17e2e0b9bd76cb560e24ef4c",
-      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.08.29/homework-windows-v1.0.0-x64.exe",
-      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.08.29/homework-windows-v1.0.0-x64.exe",
-      "mirror_url": "/downloads/releases/bundle-2026.08.29/homework-windows-v1.0.0-x64.exe"
+      "url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-windows-v1.0.0-x64.exe",
+      "github_url": "https://github.com/JXBJSOFT/hw-releases/releases/download/bundle-2026.12.20/homework-windows-v1.0.0-x64.exe",
+      "mirror_url": "/downloads/releases/bundle-2026.12.20/homework-windows-v1.0.0-x64.exe"
     }
   ]
 }
